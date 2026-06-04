@@ -1,0 +1,148 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Segoe UI", sans-serif;
+    background: linear-gradient(
+        135deg,
+        #4facfe 0%,
+        #00f2fe 100%
+    );
+    padding: 20px;
+}
+
+/* Main App */
+#zero {
+    width: 95%;
+    max-width: 650px;
+    padding: 40px;
+    border-radius: 30px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    box-shadow:
+        0 15px 35px rgba(0, 0, 0, 0.2),
+        0 0 30px rgba(255, 255, 255, 0.15);
+    text-align: center;
+    color: white;
+}
+
+/* Header */
+.first h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-size: 1.1rem;
+    opacity: 0.9;
+    margin-bottom: 30px;
+}
+
+/* Search */
+.search-box {
+    margin-bottom: 35px;
+}
+
+.search-box label {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+}
+
+#city {
+    width: 100%;
+    padding: 16px;
+    border: none;
+    border-radius: 15px;
+    font-size: 1rem;
+    outline: none;
+    margin-bottom: 15px;
+}
+
+#go {
+    width: 100%;
+    padding: 16px;
+    border: none;
+    border-radius: 15px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    color: white;
+    background: linear-gradient(
+        135deg,
+        #667eea,
+        #764ba2
+    );
+    transition: 0.3s;
+}
+
+#go:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* Weather Card */
+.weather-card {
+    margin-top: 20px;
+}
+
+#cityName {
+    font-size: 2.5rem;
+    margin-bottom: 25px;
+    font-weight: 700;
+}
+
+/* Info Grid */
+.weather-info {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.info-box {
+    background: rgba(255,255,255,0.15);
+    border-radius: 20px;
+    padding: 25px;
+    backdrop-filter: blur(8px);
+}
+
+.info-box h3 {
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+}
+
+#temp,
+#weather {
+    display: block;
+    font-size: 2rem;
+    font-weight: bold;
+    color: #fff7a8;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    #zero {
+        padding: 25px;
+    }
+
+    .first h1 {
+        font-size: 2.2rem;
+    }
+
+    .weather-info {
+        grid-template-columns: 1fr;
+    }
+
+    #cityName {
+        font-size: 2rem;
+    }
+}
